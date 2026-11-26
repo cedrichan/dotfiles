@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Mac-style trackpad curve
+# The custom curve bypasses Cinnamon's speed slider. Remove this file and select the adaptive profile to restore the original behavior.
+Exec=/bin/sh -c "xinput set-prop 'bcm5974' 'libinput Accel Custom Motion Step' 0.5 && xinput set-prop 'bcm5974' 'libinput Accel Custom Motion Points' 0 0.03835625 0.091086 0.156009 0.23256 0.31977 0.41667 0.52850875 && xinput set-prop 'bcm5974' 'libinput Accel Custom Scroll Step' 1 && xinput set-prop 'bcm5974' 'libinput Accel Custom Scroll Points' 0 0.06 && xinput set-prop 'bcm5974' 'libinput Accel Profile Enabled' 0 0 1"
+X-GNOME-Autostart-enabled=true
